@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong>Control your 3D printers from everywhere – anytime.</strong>
+  <strong>Control your 3D printers from any browser in your local network.</strong>
 </p>
 
 <p align="center">
@@ -18,6 +18,7 @@
 </p>
 
 <p align="center">
+  <a href="#end-of-life--please-read">End of life</a> ·
   <a href="#download">Download</a> ·
   <a href="#free-for-everyone">Free for everyone</a> ·
   <a href="#features">Features</a> ·
@@ -26,16 +27,47 @@
   <a href="#legal">Legal</a>
 </p>
 
+## End of life – please read
+
+> [!CAUTION]
+> Repetier-Server 2.0.2 is the **final release**. Development has ended permanently. There will be
+> **no further releases of any kind**, including no security updates, no bug fixes, and no
+> compatibility updates for new operating systems, printers, or firmware.
+
+### Intended use from now on
+
+This software is provided for use in **private, local networks only**.
+
+- Do **not** expose Repetier-Server to the internet, directly or through a port forward.
+- If remote access is required, use a VPN or a reverse proxy with authentication that you maintain
+  yourself.
+- Known and unknown security issues in this version will never be fixed. Over time, the risk of
+  operating it increases.
+- 3D printers are machines that heat up and move. Never operate a printer unattended, and make sure
+  your printer's own firmware safety features (thermal runaway protection, end stops) are enabled
+  and tested.
+
+### Support
+
+There is no support. Issues and pull requests in this repository are not monitored. The company
+behind Repetier-Server has ceased operations.
+
+### No warranty
+
+This software is provided "as is", without warranty of any kind, express or implied, including but
+not limited to the warranties of merchantability and fitness for a particular purpose. Mandatory
+statutory liability remains unaffected.
+
+---
+
 > [!IMPORTANT]
 > **Development of Repetier-Server has been discontinued.**
 >
 > This repository is the official archive and download location for Repetier-Server. It contains
 > the installers only, not the source code.
 >
-> - **Repetier-Server 2.0.1 is free for everyone** – for personal and commercial use, with all
+> - **Repetier-Server 2.0.2 is free for everyone** – for personal and commercial use, with all
 >   features and without a license key.
-> - We may publish one or two bug-fix releases if serious bugs are reported. After that, there
->   will be no further development.
 > - The automatic update check and the Repetier-Informer push service will be switched off on
 >   **30 June 2027**. Repetier-Server itself keeps working after that date.
 
@@ -49,42 +81,42 @@
 
 ## Download
 
-The latest version is **Repetier-Server 2.0.1**. All files are attached to the
+The latest version is **Repetier-Server 2.0.2**. All files are attached to the
 [latest release](https://github.com/repetier/Repetier-Server/releases/latest).
 
 <!-- Update the version in the file names and links below with every new release. -->
 
 | Platform                   | File                                                 | Requirements                              |
 | -------------------------- | ---------------------------------------------------- | ----------------------------------------- |
-| Windows (64-bit Intel/AMD) | [Repetier-Server-2.0.1-windows-x64.exe][win-x64]     | Windows 10 or 11                          |
-| Windows (ARM)              | [Repetier-Server-2.0.1-windows-arm64.exe][win-arm64] | Windows 11 on ARM                         |
-| macOS (Apple Silicon)      | [Repetier-Server-2.0.1-macos-arm64.pkg][mac-arm64]   | macOS 12 Monterey or later                |
-| macOS (Intel)              | [Repetier-Server-2.0.1-macos-x64.pkg][mac-x64]       | macOS 12 Monterey or later                |
-| Linux 64-bit Intel/AMD     | [Repetier-Server-2.0.1-linux-amd64.deb][linux-amd64] | Debian, Ubuntu or another Debian-based OS |
-| Linux 64-bit ARM           | [Repetier-Server-2.0.1-linux-arm64.deb][linux-arm64] | Debian, Ubuntu or another Debian-based OS |
-| Linux 32-bit ARM (armhf)   | [Repetier-Server-2.0.1-linux-armhf.deb][linux-armhf] | Debian, Ubuntu or another Debian-based OS |
-| Linux 32-bit ARM (armel)   | [Repetier-Server-2.0.1-linux-armel.deb][linux-armel] | Debian, Ubuntu or another Debian-based OS |
-| Linux 32-bit Intel         | [Repetier-Server-2.0.1-linux-i386.deb][linux-i386]   | Debian, Ubuntu or another Debian-based OS |
+| Windows (64-bit Intel/AMD) | [Repetier-Server-2.0.2-windows-x64.exe][win-x64]     | Windows 10 or 11                          |
+| Windows (ARM)              | [Repetier-Server-2.0.2-windows-arm64.exe][win-arm64] | Windows 11 on ARM                         |
+| macOS (Apple Silicon)      | [Repetier-Server-2.0.2-macos-arm64.pkg][mac-arm64]   | macOS 12 Monterey or later                |
+| macOS (Intel)              | [Repetier-Server-2.0.2-macos-x64.pkg][mac-x64]       | macOS 12 Monterey or later                |
+| Linux 64-bit Intel/AMD     | [Repetier-Server-2.0.2-linux-amd64.deb][linux-amd64] | Debian, Ubuntu or another Debian-based OS |
+| Linux 64-bit ARM           | [Repetier-Server-2.0.2-linux-arm64.deb][linux-arm64] | Debian, Ubuntu or another Debian-based OS |
+| Linux 32-bit ARM (armhf)   | [Repetier-Server-2.0.2-linux-armhf.deb][linux-armhf] | Debian, Ubuntu or another Debian-based OS |
+| Linux 32-bit ARM (armel)   | [Repetier-Server-2.0.2-linux-armel.deb][linux-armel] | Debian, Ubuntu or another Debian-based OS |
+| Linux 32-bit Intel         | [Repetier-Server-2.0.2-linux-i386.deb][linux-i386]   | Debian, Ubuntu or another Debian-based OS |
 
-<!-- TODO: Check the minimum Windows, macOS and glibc versions against the actual 2.0.1 builds. -->
+<!-- TODO: Check the minimum Windows, macOS and glibc versions against the actual 2.0.2 builds. -->
 
 Each release also contains a `SHA256SUMS.txt` file so you can verify your download.
 
-**Raspberry Pi:** There is also a ready-to-use SD card image with Repetier-Server 2.0.1
-preinstalled: [Repetier-Server-Image_2_0_1_v40.img.xz][pi-image]. See the
+**Raspberry Pi:** There is also a ready-to-use SD card image with Repetier-Server 2.0.2
+preinstalled: [Repetier-Server-Image_2_0_2_v40.img.xz][pi-image]. See the
 [Raspberry Pi image guide](docs/RASPBERRY-PI-IMAGE.md) for installation and setup.
 
-[pi-image]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.1/Repetier-Server-Image_2_0_1_v40.img.xz
+[pi-image]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-Image_2_0_2_v40.img.xz
 
-[win-x64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.1/Repetier-Server-2.0.1-windows-x64.exe
-[win-arm64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.1/Repetier-Server-2.0.1-windows-arm64.exe
-[mac-arm64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.1/Repetier-Server-2.0.1-macos-arm64.pkg
-[mac-x64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.1/Repetier-Server-2.0.1-macos-x64.pkg
-[linux-amd64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.1/Repetier-Server-2.0.1-linux-amd64.deb
-[linux-arm64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.1/Repetier-Server-2.0.1-linux-arm64.deb
-[linux-armhf]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.1/Repetier-Server-2.0.1-linux-armhf.deb
-[linux-armel]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.1/Repetier-Server-2.0.1-linux-armel.deb
-[linux-i386]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.1/Repetier-Server-2.0.1-linux-i386.deb
+[win-x64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-2.0.2-windows-x64.exe
+[win-arm64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-2.0.2-windows-arm64.exe
+[mac-arm64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-2.0.2-macos-arm64.pkg
+[mac-x64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-2.0.2-macos-x64.pkg
+[linux-amd64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-2.0.2-linux-amd64.deb
+[linux-arm64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-2.0.2-linux-arm64.deb
+[linux-armhf]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-2.0.2-linux-armhf.deb
+[linux-armel]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-2.0.2-linux-armel.deb
+[linux-i386]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-2.0.2-linux-i386.deb
 
 ### Which Linux package do I need?
 
@@ -102,13 +134,13 @@ dpkg --print-architecture
 | `armel` | armel   | Raspberry Pi 1 and Zero (ARMv6)                             |
 | `i386`  | i386    | Old 32-bit PCs                                              |
 
-Older 1.x versions are not published here. Version 2.0.1 includes everything the old Pro version
+Older 1.x versions are not published here. Version 2.0.2 includes everything the old Pro version
 offered, without a license key.
 
 ## Free for everyone
 
 Up to version 1.x, Repetier-Server was sold in Free, Lite and Pro editions, and many features
-required a paid license key. **Starting with version 2.0.1, every feature is unlocked for
+required a paid license key. **Starting with version 2.0.0, every feature is unlocked for
 everyone.**
 
 - No license key, no registration, no activation.
@@ -118,19 +150,19 @@ everyone.**
   (see [EULA § 1](LICENSE.md#-1-license)).
 
 If you bought a license in the past: thank you! You helped make this project possible. You no longer
-need the key with version 2.0.1.
+need the key with version 2.0.2.
 
 ## Features
 
 Repetier-Server runs on a PC, Mac, Linux server or a small board like a Raspberry Pi. It connects
-to your 3D printers and gives you a web interface you can open in any browser, from anywhere in
-your network or through a secured external connection.
+to your 3D printers and gives you a web interface you can open in any browser in your local
+network. Do not expose it to the internet (see [End of life](#end-of-life--please-read)).
 
 - **Many printers, one interface** – run and monitor several printers at the same time.
 - **Wide printer support** – Marlin, RepRap, Repetier firmware, Klipper and Bambu Lab
   printers (beta).
 - **Print queue and G-code management** – upload jobs, organize them in folders and start them
-  from anywhere.
+  from any device in your network.
 - **Webcams and timelapse** – many webcam types and sources, with timelapse recordings of your
   prints.
 - **3D G-code preview** and print time prediction.
@@ -196,7 +228,7 @@ Download the matching `.deb` package and install it with `apt`, which also insta
 dependencies:
 
 ```bash
-sudo apt install ./Repetier-Server-2.0.1-linux-arm64.deb
+sudo apt install ./Repetier-Server-2.0.2-linux-arm64.deb
 ```
 
 Then open `http://<ip-of-your-device>:3344` in your browser.
@@ -210,19 +242,16 @@ installation. All steps are described in the [Raspberry Pi image guide](docs/RAS
 ### Upgrading from 1.x
 
 > [!WARNING]
-> Version 2.0.1 uses a new storage format. **Back up your Repetier-Server data before upgrading.**
+> Version 2.0.2 uses a new storage format. **Back up your Repetier-Server data before upgrading.**
 > If you install an older version again afterwards, a lot of data will be lost.
 
-Install 2.0.1 over your existing installation. If you use Klipper printers, check the new
+Install 2.0.2 over your existing installation. If you use Klipper printers, check the new
 Klipper settings in the printer configuration after upgrading.
 
 ## Support and bug reports
 
-There is **no support** for Repetier-Server anymore.
-
-If you find a serious bug in version 2.0.1, you can
-[open an issue](https://github.com/repetier/Repetier-Server/issues/new/choose). We will read the
-reports and may publish one or two bug-fix releases, but we cannot promise a fix or an answer.
+There is **no support** for Repetier-Server anymore. Issues and pull requests in this repository
+are not monitored, and there will be no further releases (see [End of life](#end-of-life--please-read)).
 
 The documentation remains available on [repetier-server.com](https://www.repetier-server.com)
 for as long as the website is online.

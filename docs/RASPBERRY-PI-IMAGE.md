@@ -8,9 +8,9 @@ interface and a configuration tool already installed.
 
 | Image | Repetier-Server | Based on                        | File                                          |
 | ----- | --------------- | ------------------------------- | --------------------------------------------- |
-| V40   | 2.0.1           | Raspberry Pi OS Trixie (Debian) | [Repetier-Server-Image_2_0_1_v40.img.xz][v40] |
+| V40   | 2.0.2           | Raspberry Pi OS Trixie (Debian) | [Repetier-Server-Image_2_0_2_v40.img.xz][v40] |
 
-[v40]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.1/Repetier-Server-Image_2_0_1_v40.img.xz
+[v40]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-Image_2_0_2_v40.img.xz
 
 > [!IMPORTANT]
 > The image has a default user **repetier** with the password **repetier**. Change the password

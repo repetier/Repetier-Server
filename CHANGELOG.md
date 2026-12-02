@@ -4,6 +4,11 @@
 > Back up your old files if you might want to go back to an older version prior 2.0.0. The storage format has
 > changed, and older versions will lose a lot of data if you revert.
 
+## 2.0.2
+
+- Fixed save config message when already saved.
+- Fixed slow server shutdown with open webcam streams leaving go2rtc running.
+
 ## 2.0.1
 
 ### New

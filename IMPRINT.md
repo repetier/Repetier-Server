@@ -21,5 +21,5 @@ E-mail: [info@repetier.com](mailto:info@repetier.com)
 | ------------------------- | -------------------------------------------------------------- |
 | Commercial register       | Amtsgericht Krefeld, HRA 5325                                  |
 | VAT identification number | DE213748632                                                    |
-| Personally liable partner | Hot World Media GmbH, Willich (Amtsgericht Krefeld, HRB 10800) |
-| Managing director         | Marcus Littwin                                                 |
+| Personally liable partner | Hot World Media GmbH i. L., Willich (Amtsgericht Krefeld, HRB 10800) |
+| Liquidators         | Marcus Littwin, Roland Littwin                                                 |
