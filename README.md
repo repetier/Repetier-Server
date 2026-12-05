@@ -91,7 +91,7 @@ The latest version is **Repetier-Server 2.0.2**. All files are attached to the
 | Windows (64-bit Intel/AMD) | [Repetier-Server-2.0.2-windows-x64.exe][win-x64]     | Windows 10 or 11                          |
 | Windows (ARM)              | [Repetier-Server-2.0.2-windows-arm64.exe][win-arm64] | Windows 11 on ARM                         |
 | macOS (Apple Silicon)      | [Repetier-Server-2.0.2-macos-arm64.pkg][mac-arm64]   | macOS 12 Monterey or later                |
-| macOS (Intel)              | [Repetier-Server-2.0.2-macos-x64.pkg][mac-x64]       | macOS 12 Monterey or later                |
+| macOS (Intel)              | [Repetier-Server-2.0.2-macos-i64.pkg][mac-x64]       | macOS 12 Monterey or later                |
 | Linux 64-bit Intel/AMD     | [Repetier-Server-2.0.2-linux-amd64.deb][linux-amd64] | Debian, Ubuntu or another Debian-based OS |
 | Linux 64-bit ARM           | [Repetier-Server-2.0.2-linux-arm64.deb][linux-arm64] | Debian, Ubuntu or another Debian-based OS |
 | Linux 32-bit ARM (armhf)   | [Repetier-Server-2.0.2-linux-armhf.deb][linux-armhf] | Debian, Ubuntu or another Debian-based OS |
@@ -111,7 +111,7 @@ preinstalled: [Repetier-Server-Image_2_0_2_v40.img.xz][pi-image]. See the
 [win-x64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-2.0.2-windows-x64.exe
 [win-arm64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-2.0.2-windows-arm64.exe
 [mac-arm64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-2.0.2-macos-arm64.pkg
-[mac-x64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-2.0.2-macos-x64.pkg
+[mac-x64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-2.0.2-macos-i64.pkg
 [linux-amd64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-2.0.2-linux-amd64.deb
 [linux-arm64]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-2.0.2-linux-arm64.deb
 [linux-armhf]: https://github.com/repetier/Repetier-Server/releases/download/v2.0.2/Repetier-Server-2.0.2-linux-armhf.deb

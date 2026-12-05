@@ -28,7 +28,7 @@ The full list of changes is in the
 | Windows (64-bit Intel/AMD) | `Repetier-Server-2.0.2-windows-x64.exe`   |
 | Windows (ARM)              | `Repetier-Server-2.0.2-windows-arm64.exe` |
 | macOS (Apple Silicon)      | `Repetier-Server-2.0.2-macos-arm64.pkg`   |
-| macOS (Intel)              | `Repetier-Server-2.0.2-macos-x64.pkg`     |
+| macOS (Intel)              | `Repetier-Server-2.0.2-macos-i64.pkg`     |
 | Linux 64-bit Intel/AMD     | `Repetier-Server-2.0.2-linux-amd64.deb`   |
 | Linux 64-bit ARM           | `Repetier-Server-2.0.2-linux-arm64.deb`   |
 | Linux 32-bit ARM (armhf)   | `Repetier-Server-2.0.2-linux-armhf.deb`   |
