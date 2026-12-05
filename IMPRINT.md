@@ -12,14 +12,13 @@ Germany
 E-mail: [info@repetier.com](mailto:info@repetier.com)
 
 > [!NOTE]
-> There is no customer support for Repetier-Server. Please report bugs through
-> [GitHub Issues](https://github.com/repetier/Repetier-Server/issues/new/choose).
+> There is no customer support for Repetier-Server, and bug reports are no longer accepted.
 
 ## Company details
 
-| Item                      | Details                                                        |
-| ------------------------- | -------------------------------------------------------------- |
-| Commercial register       | Amtsgericht Krefeld, HRA 5325                                  |
-| VAT identification number | DE213748632                                                    |
+| Item                      | Details                                                              |
+| ------------------------- | -------------------------------------------------------------------- |
+| Commercial register       | Amtsgericht Krefeld, HRA 5325                                        |
+| VAT identification number | DE213748632                                                          |
 | Personally liable partner | Hot World Media GmbH i. L., Willich (Amtsgericht Krefeld, HRB 10800) |
-| Liquidators         | Marcus Littwin, Roland Littwin                                                 |
+| Liquidators               | Marcus Littwin, Roland Littwin                                       |
